@@ -1,5 +1,6 @@
 敏捷家大本营（AgilePlus）
 
+- [敏捷知识库](./0AgileKnowledge)
 - [敏捷论坛](https://github.com/bobjiang/AgilePlus/issues)
 - [敏捷实践](./AgilePractice)
 - [敏捷招聘](https://trello.com/b/jjN2Qygc/agilejobs)
