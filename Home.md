@@ -5,3 +5,4 @@
 - [敏捷实践](./AgilePractice)
 - [敏捷招聘](https://github.com/bobjiang/AgilePlus/issues?q=is%3Aissue+is%3Aopen+label%3Ajobs)
 - [敏捷读书](https://github.com/bobjiang/AgilePlus.wiki.git)
+- [敏捷工具](https://github.com/bobjiang/AgilePlus.wiki.git)
